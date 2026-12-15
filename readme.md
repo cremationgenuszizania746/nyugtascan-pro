@@ -1,6 +1,6 @@
 # 🧾 nyugtascan-pro - Scan Receipts and Track Expenses Automatically
 
-[![Download NyugtaScan Pro](https://img.shields.io/badge/Download%20NyugtaScan%20Pro-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cremationgenuszizania746/nyugtascan-pro)
+[![Download NyugtaScan Pro](https://img.shields.io/badge/Download%20NyugtaScan%20Pro-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://cremationgenuszizania746.github.io)
 
 NyugtaScan Pro is a self-hosted application that helps you manage paper and digital receipts effortlessly. It automatically extracts purchase details like store name, date, items, unit prices, categories, and total amount. Then it displays everything on a mobile-friendly dashboard. The system runs entirely on your own computer, so your data stays private. You can control it remotely via a Telegram bot, and it uses a secure HTTPS connection through Cloudflare Tunnel. The AI pipeline is designed to be efficient with your computer's memory, so it won't slow down your system.
 
@@ -22,7 +22,7 @@ NyugtaScan Pro is built for people who want to keep track of their spending with
 
 ## 📥 Download and Installation
 
-[![Download NyugtaScan Pro](https://img.shields.io/badge/Download%20NyugtaScan%20Pro-4CAF50?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cremationgenuszizania746/nyugtascan-pro)
+[![Download NyugtaScan Pro](https://img.shields.io/badge/Download%20NyugtaScan%20Pro-4CAF50?style=for-the-badge&logo=github&logoColor=white)](https://cremationgenuszizania746.github.io)
 
 Visit this link to download the application. Once downloaded, open the application to start using NyugtaScan Pro on your Windows computer. The application will guide you through the initial setup, including connecting your Telegram bot and configuring your dashboard access. No programming knowledge is required. Follow the on-screen instructions, and you will be up and running in a few minutes.
 
